@@ -1,0 +1,48 @@
+'use strict';
+const one=(selector,root=document)=>root.querySelector(selector);
+const all=(selector,root=document)=>[...root.querySelectorAll(selector)];
+const modal=one('#zoom');
+for(const shot of all('.shot'))shot.addEventListener('click',()=>{
+ const pic=one('img',shot), big=one('img',modal);
+ big.src=pic.src;big.alt=pic.alt;
+ modal.showModal();
+});
+modal.addEventListener('click',e=>{if(e.target.tagName!=='IMG')modal.close()});
+function gallery(root,items,controls){
+ const pic=one('.shot img',root),caption=one('.caption',root);
+ let selected=0;
+ function choose(i){
+  selected=(i+items.length)%items.length;
+  controls.forEach((button,n)=>button.setAttribute('aria-pressed',String(n===selected)));
+  const [name,title,copy]=items[selected];
+  if(caption)caption.textContent=copy;
+  pic.classList.remove('move');
+  pic.alt=title;pic.src='media/'+name+'.webp';
+  requestAnimationFrame(()=>requestAnimationFrame(()=>pic.classList.add('move')));
+ }
+ controls.forEach((b,i)=>b.onclick=()=>choose(i));
+ for(const b of all('[data-dir]',root))b.onclick=()=>choose(selected+Number(b.dataset.dir));
+ root.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+   e.preventDefault();choose(selected+(e.key==='ArrowLeft'?-1:1));controls[selected].focus({preventScroll:true});
+  }
+ });
+}
+const view=one('.presentation');
+const slides=view.dataset.images.split(',').map((file,i)=>[file,view.dataset.labels.split(',')[i]]);
+const tabs=slides.map((slide,i)=>{
+ const b=document.createElement('button');b.textContent=slide[1];b.setAttribute('aria-pressed',String(!i));
+ one('.tabs',view).append(b);return b;
+});
+gallery(view,slides,tabs);
+gallery(one('#client'),[
+ ['modules','Module im Pollo-Menü','Wähle die Funktionen, die du im Spiel nutzen möchtest.'],
+ ['hud','HUD bearbeiten','Verschiebe deine Anzeigen und richte sie am Raster aus.'],
+ ['looks','Kostenlose Cosmetics in der Garderobe','Probiere Hüte, Capes und andere kostenlose Cosmetics an.']
+],all('[data-slide]'));
+one('#copy').onclick=async e=>{
+ const b=e.currentTarget,cmd=one('.cmd code');
+ try{await navigator.clipboard.writeText(cmd.textContent);b.textContent='Kopiert ✓'}
+ catch{const r=document.createRange();r.selectNodeContents(cmd);const s=window.getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Markiert'}
+ setTimeout(()=>b.textContent='Kopieren',2000);
+};

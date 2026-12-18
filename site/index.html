@@ -1,1 +1,90 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pollo Client</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#111215;color:#fff;font:18px/1.5 system-ui}main{max-width:31rem;padding:2rem}h1{font-size:clamp(36px,8vw,72px);font-style:italic;letter-spacing:-.05em;margin:0}span{color:#ffbb27}p{color:#c6c6ca}small{color:#999}</style><main><h1>POLLO <span>CLIENT</span></h1><p>Die ersten Downloads für Windows und Linux sind in Vorbereitung.</p><small>Unabhängiges Community-Projekt für Minecraft Java Edition.</small></main></html>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101114">
+<title>Pollo Client – Minecraft-Launcher für Windows und Linux</title>
+<meta name="description" content="Pollo Client für Minecraft Java 1.21.11. Installiere den eigenständigen Launcher mit Fabric, HUD-Editor, kostenlosen Cosmetics und optionaler Discord-Spielanzeige.">
+<meta property="og:title" content="Pollo Client · Windows & Linux">
+<meta property="og:description" content="Dein Minecraft-Setup mit Fabric, eigenen Profilen und einem anpassbaren HUD.">
+<meta property="og:image" content="https://pollo-client.onrender.com/media/launcher.webp">
+<link rel="icon" href="media/pollo.png">
+<link rel="preload" href="media/Montserrat_700Bold_Italic.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="media/launcher.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+<symbol id="windows" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M1 4.5l9-1.24v8.1H1zm10.4-1.42L23 1.5v9.86H11.4zM1 12.7h9v8.07l-9-1.23zm10.4 0H23v9.8l-11.6-1.59z"/></symbol>
+<symbol id="terminal" viewBox="0 0 24 24"><rect x="1.5" y="3.5" width="21" height="17" rx="3"/><path d="m6 8 4 4-4 4m7 0h5"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5M4 15v5h5m6-16h5v5m0 6v5h-5"/></symbol>
+</svg>
+<header><nav class="wrap" aria-label="Hauptmenü">
+<a class="brand" href="#download" aria-label="Pollo Client Startseite"><img src="media/pollo.png" width="51" height="51" alt=""><b>POLLO <i>CLIENT</i></b></a>
+<div class="links"><a href="#client">Im Spiel</a><a href="#setup">Installation</a><a href="#faq">FAQ</a></div>
+<a class="navbtn" href="#download"><svg><use href="#down"/></svg>Download</a>
+</nav></header>
+<main>
+<section id="download" class="hero">
+<div class="sky" aria-hidden="true"></div>
+<div class="wrap stage">
+<div class="intro">
+<div class="eyebrow"><em></em>Minecraft Java<span>/</span>Fabric 1.21.11</div>
+<h1>POLLO<br><i>CLIENT</i></h1>
+<p>Starte Minecraft mit deinen Mods, deinem HUD und einem direkten Weg auf deinen Lieblingsserver.</p>
+<div class="downloads">
+<a class="button win" href="Pollo-Setup.exe" download><svg><use href="#windows"/></svg><span>Windows<small>Setup · x64</small></span><svg class="dl"><use href="#down"/></svg></a>
+<a class="button linux" href="Pollo-Linux.sh" download><svg><use href="#terminal"/></svg><span>Linux<small>Installer · x64</small></span><svg class="dl"><use href="#down"/></svg></a>
+</div>
+<div class="meta">Launcher 0.11.1 <span>·</span> Client 0.13.0 <span>·</span> <a href="#setup">So geht’s</a></div>
+</div>
+<div class="presentation gallery" data-images="launcher,mods,design" data-labels="Startseite,Mods,Design">
+<button class="shot" aria-label="Launcher-Vorschau vergrößern"><img width="1060" height="666" src="media/launcher.webp" alt="Startseite des Pollo Launchers mit der SenorPollo-Lobby und Microsoft-Anmeldung" fetchpriority="high"><svg class="expand"><use href="#expand"/></svg></button>
+<div class="controls"><button class="arrow" data-dir="-1" aria-label="Vorherige Ansicht"><svg><use href="#prev"/></svg></button><div class="tabs"></div><button class="arrow" data-dir="1" aria-label="Nächste Ansicht"><svg><use href="#next"/></svg></button></div>
+</div>
+</div></section>
+<section class="wrap ingame" id="client">
+<div class="gamecopy"><div class="eyebrow"><em></em>Im Spiel</div>
+<h2>Dein Setup.<br><i>Deine Regeln.</i></h2>
+<p>Öffne mit der <kbd>rechten Shift-Taste</kbd> das Pollo-Menü. Wechsle zwischen Profilen, verschiebe deine Anzeigen oder probiere einen neuen Look an.</p>
+<div class="options">
+<button data-slide="0" aria-pressed="true"><span>01</span>Module<svg><use href="#next"/></svg></button>
+<button data-slide="1" aria-pressed="false"><span>02</span>HUD-Editor<svg><use href="#next"/></svg></button>
+<button data-slide="2" aria-pressed="false"><span>03</span>Garderobe<svg><use href="#next"/></svg></button>
+</div></div>
+<div class="gameview"><button class="shot" aria-label="Client-Vorschau vergrößern"><img width="1436" height="808" src="media/modules.webp" loading="lazy" alt="Module im Pollo-Menü"><svg class="expand"><use href="#expand"/></svg></button>
+<p aria-live="polite" class="caption">Wähle die Funktionen, die du im Spiel nutzen möchtest.</p></div>
+</section>
+<section id="setup"><div class="wrap">
+<div class="eyebrow"><em></em>Installation</div><h2>Los geht’s.</h2>
+<div class="systems">
+<article><h3><svg><use href="#windows"/></svg>Windows 10 / 11</h3>
+<p>Öffne <strong>Pollo-Setup.exe</strong> und folge dem Assistenten. Du findest Pollo anschließend im Startmenü. Die Desktop-Verknüpfung ist optional.</p><p class="note">Das Setup hat noch kein Windows-Herausgeberzertifikat. Bei einer Warnung prüfe die Quelle und die Prüfsumme, bevor du fortfährst.</p>
+<a href="Pollo-Setup.exe" download>Windows-Setup laden <svg><use href="#down"/></svg></a></article>
+<article><h3><svg><use href="#terminal"/></svg>Linux</h3>
+<p>Öffne ein Terminal im Downloadordner und führe diesen Befehl als normaler Benutzer aus.</p>
+<div class="cmd"><code>sh Pollo-Linux.sh</code><button id="copy" aria-live="polite">Kopieren</button></div>
+<p class="note">Für x86_64 mit glibc, etwa CachyOS oder Ubuntu. Benötigt curl, tar, coreutils und eine grafische Oberfläche mit X11 oder XWayland.</p>
+<a href="Pollo-Linux.sh" download>Linux-Installer laden <svg><use href="#down"/></svg></a></article>
+</div>
+<div class="after"><p>Beide Installer laden Java 21 und Pollo herunter, zusammen etwa 60 MB. Melde dich anschließend mit deinem Microsoft-Konto an und wähle „Spielen“. Minecraft und Fabric werden separat geladen.</p><a href="SHA256SUMS.txt">SHA-256 prüfen ↗</a></div>
+</div></section>
+<section class="wrap faq" id="faq">
+<div><div class="eyebrow"><em></em>FAQ</div><h2>Noch Fragen?</h2></div>
+<div>
+<details open><summary>Brauche ich Minecraft Java Edition?</summary><p>Ja. Pollo ist kostenlos. Zum Spielen brauchst du ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition. Die Anmeldung findet im Browser bei Microsoft statt. Der Launcher selbst hat kein Passwortfeld.</p></details>
+<details><summary>Wie aktiviere ich den Discord-Status?</summary><p>Öffne die Discord-Desktop-App und erlaube die Anzeige deiner Spielaktivität. Aktiviere im Launcher unter dem Zahnrad „Spielaktivität anzeigen“ und starte Minecraft. Lass den Launcher offen. Pollo meldet den Spielmodus und die Spieldauer, keine Serveradresse oder Weltnamen.</p></details>
+<details><summary>Wie bekomme ich neue Versionen?</summary><p>Pollo sucht beim Öffnen nach Updates. Signierte Launcher- und Client-Updates werden im Hintergrund geladen und beim nächsten Launcher-Start übernommen. Unter dem Zahnrad kannst du die Automatik abschalten und manuell prüfen. Java und der Installer werden separat aktualisiert.</p></details>
+<details><summary>Wo liegen meine Welten und Einstellungen?</summary><p>Deine Daten liegen im Benutzerordner unter <code>.pollo-community/standalone-1.21.11</code>. Über das Ordnersymbol im Launcher kommst du zum Spielverzeichnis. Beim Deinstallieren bleiben deine Daten erhalten.</p></details>
+<details><summary>Wie deinstalliere ich Pollo?</summary><p>Schließe Spiel und Launcher. Unter Windows findest du Pollo Client in den installierten Apps. Unter Linux nutze im Terminal <code>sh ~/.local/opt/pollo-client/Uninstall.sh</code>.</p></details>
+<details><summary>Ist das ein offizieller Client?</summary><p>Pollo ist ein unabhängiges Community-Projekt. Es besteht keine offizielle Verbindung zu Mojang, Microsoft oder dem SenorPollo Network. Beachte auf jedem Server die Regeln für Mods.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#download"><img src="media/pollo.png" alt="" width="42" height="42"><b>POLLO <i>CLIENT</i></b></a><p>Unabhängiges Community-Projekt. Kein offizielles Minecraft-Produkt.<br>Von Mojang oder Microsoft weder genehmigt noch unterstützt.</p><a href="#download">Nach oben ↑</a></div></footer>
+<dialog id="zoom"><button autofocus aria-label="Vorschau schließen">×</button><img alt=""></dialog>
+</body></html>
