@@ -1,3 +1,3 @@
 5bb373f7ec607ca956bde01c0f940a29cd17e8a3f08bd6250ca00dff578eb793  Pollo-Setup.exe
 37a8e143c502f6268e13c9445a907529d42ae9c8be7f96da4a8605489afc1cbe  Pollo-Linux.sh
-8ede16607bc893f79f753dbea45dfa85026f3ce5a693a848e5e82661cd0c6e4b  updates/pollo-1110.jar
+138409f5a95ce3a77bbaa92cf026d50ccc9bf24f7cdae3a8baa4af3cc4cfacde  updates/pollo-1111.jar

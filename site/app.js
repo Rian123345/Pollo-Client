@@ -17,7 +17,7 @@ function gallery(root,items,controls){
   const [name,title,copy]=items[selected];
   if(caption)caption.textContent=copy;
   pic.classList.remove('move');
-  pic.alt=title;pic.src='media/'+name+'.webp';
+  pic.alt=title;pic.src='media/'+name+'.webp?v=1111';
   requestAnimationFrame(()=>requestAnimationFrame(()=>pic.classList.add('move')));
  }
  controls.forEach((b,i)=>b.onclick=()=>choose(i));
@@ -38,7 +38,8 @@ gallery(view,slides,tabs);
 gallery(one('#client'),[
  ['modules','Module im Pollo-Menü','Wechsle zwischen Kacheln und einer kompakten Liste für alle 39 Module.'],
  ['hud','HUD bearbeiten','Ordne deine Anzeigen schon vor dem Spiel an. Im Editor kannst du Änderungen rückgängig machen.'],
- ['looks','Kostenlose Cosmetics in der Garderobe','Probiere Hüte, Capes und andere kostenlose Cosmetics an.']
+ ['looks','Kostenlose Cosmetics in der Garderobe','Probiere die neuen 3D-Modelle, Capes und Partikeleffekte an.'],
+ ['emotes','Emote-Rad mit acht Animationen','Drücke B für das Emote-Rad und X zum Beenden. Vier der acht Emotes laufen beim Gehen weiter.']
 ],all('[data-slide]'));
 one('#copy').onclick=async e=>{
  const b=e.currentTarget,cmd=one('.cmd code');
