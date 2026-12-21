@@ -36,7 +36,7 @@ const tabs=slides.map((slide,i)=>{
 });
 gallery(view,slides,tabs);
 gallery(one('#client'),[
- ['modules','Module im Pollo-Menü','Wechsle zwischen Kacheln und einer kompakten Liste für alle 41 Module.'],
+ ['modules','Module im Pollo-Menü','Wechsle zwischen Kacheln und einer kompakten Liste für alle 39 Module.'],
  ['hud','HUD bearbeiten','Ordne deine Anzeigen schon vor dem Spiel an. Im Editor kannst du Änderungen rückgängig machen.'],
  ['looks','Kostenlose Cosmetics in der Garderobe','Probiere Hüte, Capes und andere kostenlose Cosmetics an.']
 ],all('[data-slide]'));
