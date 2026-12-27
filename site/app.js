@@ -17,7 +17,7 @@ function gallery(root,items,controls){
   const [name,title,copy]=items[selected];
   if(caption)caption.textContent=copy;
   pic.classList.remove('move');
-  pic.alt=title;pic.src='media/'+name+'.webp?v=1115';
+  pic.alt=title;pic.src='media/'+name+'.webp?v=1116';
   requestAnimationFrame(()=>requestAnimationFrame(()=>pic.classList.add('move')));
  }
  controls.forEach((b,i)=>b.onclick=()=>choose(i));
