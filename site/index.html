@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101114">
 <title>Pollo Client – Minecraft-Launcher für Windows und Linux</title>
-<meta name="description" content="Pollo Client für Minecraft Java 1.21.11. Installiere den eigenständigen Launcher mit Fabric, Farbkorrektur, HUD-Editor, kostenlosen Cosmetics, acht Emotes und optionaler Discord-Spielanzeige.">
+<meta name="description" content="Pollo Client für Minecraft Java 1.21.11. Installiere den eigenständigen Launcher mit mehreren Minecraft-Konten, Fabric, Farbkorrektur, HUD-Editor, kostenlosen Cosmetics, acht Emotes und optionaler Discord-Spielanzeige.">
 <meta property="og:title" content="Pollo Client · Windows & Linux">
 <meta property="og:description" content="Dein Minecraft-Setup mit Fabric, eigenen Profilen und einem anpassbaren HUD.">
 <meta property="og:image" content="https://pollo-client.onrender.com/media/launcher.webp">
@@ -13,7 +13,7 @@
 <link rel="preload" href="media/Montserrat_700Bold_Italic.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="media/launcher.webp" as="image">
 <link rel="stylesheet" href="style.css">
-<script src="app.js?v=1113" defer></script>
+<script src="app.js?v=1114" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -41,10 +41,10 @@
 <a class="button win" href="Pollo-Setup.exe" download><svg><use href="#windows"/></svg><span>Windows<small>Setup · x64</small></span><svg class="dl"><use href="#down"/></svg></a>
 <a class="button linux" href="Pollo-Linux.sh" download><svg><use href="#terminal"/></svg><span>Linux<small>Installer · x64</small></span><svg class="dl"><use href="#down"/></svg></a>
 </div>
-<div class="meta">Launcher 0.18.0 <span>·</span> Client 0.18.0 <span>·</span> <a href="#setup">So geht’s</a></div>
+<div class="meta">Launcher 0.19.0 <span>·</span> Client 0.19.0 <span>·</span> <a href="#setup">So geht’s</a></div>
 </div>
 <div class="presentation gallery" data-images="launcher,mods,design" data-labels="Startseite,Mods,Design">
-<button class="shot" aria-label="Launcher-Vorschau vergrößern"><img width="1060" height="666" src="media/launcher.webp?v=1113" alt="Startseite des Pollo Launchers mit der SenorPollo-Lobby und Microsoft-Anmeldung" fetchpriority="high"><svg class="expand"><use href="#expand"/></svg></button>
+<button class="shot" aria-label="Launcher-Vorschau vergrößern"><img width="1060" height="666" src="media/launcher.webp?v=1114" alt="Startseite des Pollo Launchers mit der SenorPollo-Lobby und Microsoft-Anmeldung" fetchpriority="high"><svg class="expand"><use href="#expand"/></svg></button>
 <div class="controls"><button class="arrow" data-dir="-1" aria-label="Vorherige Ansicht"><svg><use href="#prev"/></svg></button><div class="tabs"></div><button class="arrow" data-dir="1" aria-label="Nächste Ansicht"><svg><use href="#next"/></svg></button></div>
 </div>
 </div></section>
@@ -58,7 +58,7 @@
 <button data-slide="2" aria-pressed="false"><span>03</span>Garderobe<svg><use href="#next"/></svg></button>
 <button data-slide="3" aria-pressed="false"><span>04</span>Emotes<svg><use href="#next"/></svg></button>
 </div></div>
-<div class="gameview"><button class="shot" aria-label="Client-Vorschau vergrößern"><img width="1436" height="808" src="media/modules.webp?v=1113" loading="lazy" alt="Module im Pollo-Menü"><svg class="expand"><use href="#expand"/></svg></button>
+<div class="gameview"><button class="shot" aria-label="Client-Vorschau vergrößern"><img width="1436" height="808" src="media/modules.webp?v=1114" loading="lazy" alt="Module im Pollo-Menü"><svg class="expand"><use href="#expand"/></svg></button>
 <p aria-live="polite" class="caption">Wechsle zwischen Kacheln und einer kompakten Liste für alle 40 Module.</p></div>
 </section>
 <section id="setup"><div class="wrap">
@@ -88,12 +88,14 @@
 <details><summary>Wo finde ich die Performance-Einstellungen unter Linux?</summary><p>Öffne im Launcher das Zahnrad und wähle „Performance“. Dort kannst du Feral GameMode, MangoHud, die dedizierte GPU und Zink einzeln für den nächsten Spielstart auswählen. Alle vier Optionen sind anfangs aus. Fehlt ein Programm, installiere das angezeigte Paket und klicke auf „Erneut prüfen“. Zink ist experimentell. „Zurücksetzen“ schaltet die vier Startoptionen aus.</p></details>
 <details><summary>Wie wähle ich unter Linux meine Grafikkarte?</summary><p>Öffne „Performance“ und klicke auf „GPU wählen“. Bei Intel und AMD kannst du direkt den AMD-Eintrag auswählen. Fehlt der Eintrag und läuft Minecraft auf dem integrierten Grafikchip, probiere „Mesa · PRIME 1“. Damit fordert Pollo die erste andere Karte an. Starte Minecraft neu und prüfe mit F3 den angezeigten Grafikchip. Die Auswahl im Launcher allein bestätigt den Wechsel noch nicht.</p></details>
 <details><summary>Wie messe ich FPS und Ruckler?</summary><p>Öffne in einer Welt mit der rechten Umschalttaste die Einstellungen und wähle beim FPS-Benchmark „60 s starten“. Nach drei Sekunden Vorlauf beginnt die Messung. Nach dem Beenden von Minecraft findest du unter „Installation → Performance &amp; Benchmark → FPS-Benchmark“ den Verlauf und den letzten Vergleich. Die Messwerte bleiben auf deinem Gerät.</p></details>
-<details><summary>Kann ich angemeldet bleiben?</summary><p>Öffne vor der Anmeldung im Launcher „Konto“ und aktiviere „Angemeldet bleiben“. Windows schützt die Anmeldung im Benutzerprofil. Linux benötigt einen entsperrten Schlüsselbund mit Secret Service und <code>secret-tool</code>. Ohne diese Option endet die Sitzung beim Schließen des Launchers. Auf gemeinsam genutzten PCs lass die Option ausgeschaltet. Du kannst die gespeicherte Anmeldung unter „Konto“ entfernen.</p></details>
+<details id="konten"><summary>Wie wechsle ich mein Minecraft-Konto?</summary><p>Klicke im Launcher oben rechts auf deinen Skin-Kopf oder auf „Konto“. Über „Mit Microsoft anmelden“ kannst du ein weiteres Konto hinzufügen. Klicke vor dem Spielstart auf das gewünschte Profil. Der gelbe Haken markiert das aktive Konto. Welten und Mods bleiben beim Wechsel erhalten.</p><p><a href="media/accounts.webp">Kontoauswahl mit Beispielprofilen ansehen</a></p></details>
+<details><summary>Kann ich angemeldet bleiben?</summary><p>Aktiviere vor der Anmeldung „Angemeldet bleiben“ für das jeweilige Konto. Windows schützt die Anmeldung im Benutzerprofil. Linux benötigt einen entsperrten Schlüsselbund mit Secret Service und <code>secret-tool</code>. Ohne die Option gilt eine neue Anmeldung nur bis zum Schließen des Launchers. Auf gemeinsam genutzten PCs lass sie ausgeschaltet.</p><p>Über den Papierkorb entfernst du ein einzelnes Konto aus Pollo. Dein Microsoft-Konto und deine Welten bleiben erhalten.</p></details>
+<details id="serverpakete"><summary>Wer entscheidet über Server-Ressourcenpakete?</summary><p>Seit 0.19.0 übernimmt Pollo die Auswahl aus Minecraft. Wenn du vor dem Download gefragt werden möchtest, bearbeite den Server in der Mehrspielerliste und stelle „Server-Ressourcenpakete“ auf „Nachfragen“. Eine bereits gespeicherte Auswahl bleibt erhalten.</p></details>
 <details><summary>Wie prüfe ich alle Spieldateien?</summary><p>Pollo prüft die Spielbibliotheken bei jedem Start. Bei unveränderten Spielressourcen verwendet es für höchstens sieben Tage das letzte Prüfergebnis. Über „Installation → Installieren / Prüfen“ kannst du die vollständige Prüfung sofort ausführen.</p></details>
 <details><summary>Wie aktiviere ich den Discord-Status?</summary><p>Öffne die Discord-Desktop-App und erlaube die Anzeige deiner Spielaktivität. Aktiviere im Launcher unter dem Zahnrad „Spielaktivität anzeigen“ und starte Minecraft. Lass den Launcher offen. Pollo meldet den Spielmodus und die Spieldauer, keine Serveradresse oder Weltnamen.</p></details>
 <details><summary>Wie bekomme ich neue Versionen?</summary><p>Pollo sucht beim Öffnen nach Updates. Signierte Launcher- und Client-Updates werden im Hintergrund geladen und beim nächsten Launcher-Start übernommen. Unter dem Zahnrad kannst du die Automatik abschalten und manuell prüfen. Java und der Installer werden separat aktualisiert.</p></details>
 <details><summary>Wo liegen meine Welten und Einstellungen?</summary><p>Deine Daten liegen im Benutzerordner unter <code>.pollo-community/standalone-1.21.11</code>. Über das Ordnersymbol im Launcher kommst du zum Spielverzeichnis. Beim Deinstallieren bleiben deine Daten erhalten.</p></details>
-<details><summary>Wie deinstalliere ich Pollo?</summary><p>Entferne zuerst eine eventuell gespeicherte Anmeldung unter „Konto“. Schließe dann Spiel und Launcher. Unter Windows findest du Pollo Client in den installierten Apps. Unter Linux nutze im Terminal <code>sh ~/.local/opt/pollo-client/Uninstall.sh</code>.</p></details>
+<details><summary>Wie deinstalliere ich Pollo?</summary><p>Entferne zuerst alle gespeicherten Anmeldungen im Kontomenü. Schließe dann Spiel und Launcher. Unter Windows findest du Pollo Client in den installierten Apps. Unter Linux nutze im Terminal <code>sh ~/.local/opt/pollo-client/Uninstall.sh</code>.</p></details>
 <details><summary>Ist das ein offizieller Client?</summary><p>Pollo ist ein unabhängiges Community-Projekt. Es besteht keine offizielle Verbindung zu Mojang, Microsoft oder dem SenorPollo Network. Beachte auf jedem Server die Regeln für Mods.</p></details>
 </div></section>
 </main>
