@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101114">
 <title>Pollo Client – Minecraft-Launcher für Windows und Linux</title>
-<meta name="description" content="Pollo Client für Minecraft Java 1.21.11. Installiere den eigenständigen Launcher mit Fabric, HUD-Editor, kostenlosen Cosmetics, acht Emotes und optionaler Discord-Spielanzeige.">
+<meta name="description" content="Pollo Client für Minecraft Java 1.21.11. Installiere den eigenständigen Launcher mit Fabric, Farbkorrektur, HUD-Editor, kostenlosen Cosmetics, acht Emotes und optionaler Discord-Spielanzeige.">
 <meta property="og:title" content="Pollo Client · Windows & Linux">
 <meta property="og:description" content="Dein Minecraft-Setup mit Fabric, eigenen Profilen und einem anpassbaren HUD.">
 <meta property="og:image" content="https://pollo-client.onrender.com/media/launcher.webp">
@@ -13,7 +13,7 @@
 <link rel="preload" href="media/Montserrat_700Bold_Italic.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="media/launcher.webp" as="image">
 <link rel="stylesheet" href="style.css">
-<script src="app.js?v=1112" defer></script>
+<script src="app.js?v=1113" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -41,25 +41,25 @@
 <a class="button win" href="Pollo-Setup.exe" download><svg><use href="#windows"/></svg><span>Windows<small>Setup · x64</small></span><svg class="dl"><use href="#down"/></svg></a>
 <a class="button linux" href="Pollo-Linux.sh" download><svg><use href="#terminal"/></svg><span>Linux<small>Installer · x64</small></span><svg class="dl"><use href="#down"/></svg></a>
 </div>
-<div class="meta">Launcher 0.17.1 <span>·</span> Client 0.17.1 <span>·</span> <a href="#setup">So geht’s</a></div>
+<div class="meta">Launcher 0.18.0 <span>·</span> Client 0.18.0 <span>·</span> <a href="#setup">So geht’s</a></div>
 </div>
 <div class="presentation gallery" data-images="launcher,mods,design" data-labels="Startseite,Mods,Design">
-<button class="shot" aria-label="Launcher-Vorschau vergrößern"><img width="1060" height="666" src="media/launcher.webp" alt="Startseite des Pollo Launchers mit der SenorPollo-Lobby und Microsoft-Anmeldung" fetchpriority="high"><svg class="expand"><use href="#expand"/></svg></button>
+<button class="shot" aria-label="Launcher-Vorschau vergrößern"><img width="1060" height="666" src="media/launcher.webp?v=1113" alt="Startseite des Pollo Launchers mit der SenorPollo-Lobby und Microsoft-Anmeldung" fetchpriority="high"><svg class="expand"><use href="#expand"/></svg></button>
 <div class="controls"><button class="arrow" data-dir="-1" aria-label="Vorherige Ansicht"><svg><use href="#prev"/></svg></button><div class="tabs"></div><button class="arrow" data-dir="1" aria-label="Nächste Ansicht"><svg><use href="#next"/></svg></button></div>
 </div>
 </div></section>
 <section class="wrap ingame" id="client">
 <div class="gamecopy"><div class="eyebrow"><em></em>Im Spiel</div>
 <h2>Dein Setup.<br><i>Deine Regeln.</i></h2>
-<p>Öffne mit der <kbd>rechten Shift-Taste</kbd> das Pollo-Menü. Wechsle zwischen Profilen, verschiebe deine Anzeigen oder probiere einen neuen Look an.</p>
+<p>Öffne mit der <kbd>rechten Shift-Taste</kbd> das Pollo-Menü. Wechsle zwischen Profilen, verschiebe deine Anzeigen oder passe die Farben deiner Spielwelt an.</p>
 <div class="options">
 <button data-slide="0" aria-pressed="true"><span>01</span>Module<svg><use href="#next"/></svg></button>
 <button data-slide="1" aria-pressed="false"><span>02</span>HUD-Editor<svg><use href="#next"/></svg></button>
 <button data-slide="2" aria-pressed="false"><span>03</span>Garderobe<svg><use href="#next"/></svg></button>
 <button data-slide="3" aria-pressed="false"><span>04</span>Emotes<svg><use href="#next"/></svg></button>
 </div></div>
-<div class="gameview"><button class="shot" aria-label="Client-Vorschau vergrößern"><img width="1436" height="808" src="media/modules.webp" loading="lazy" alt="Module im Pollo-Menü"><svg class="expand"><use href="#expand"/></svg></button>
-<p aria-live="polite" class="caption">Wechsle zwischen Kacheln und einer kompakten Liste für alle 39 Module.</p></div>
+<div class="gameview"><button class="shot" aria-label="Client-Vorschau vergrößern"><img width="1436" height="808" src="media/modules.webp?v=1113" loading="lazy" alt="Module im Pollo-Menü"><svg class="expand"><use href="#expand"/></svg></button>
+<p aria-live="polite" class="caption">Wechsle zwischen Kacheln und einer kompakten Liste für alle 40 Module.</p></div>
 </section>
 <section id="setup"><div class="wrap">
 <div class="eyebrow"><em></em>Installation</div><h2>Los geht’s.</h2>
@@ -79,6 +79,7 @@
 <div><div class="eyebrow"><em></em>FAQ</div><h2>Noch Fragen?</h2></div>
 <div>
 <details open><summary>Brauche ich Minecraft Java Edition?</summary><p>Ja. Pollo ist kostenlos. Zum Spielen brauchst du ein Microsoft-Konto mit Zugriff auf Minecraft Java Edition. Die Anmeldung findet im Browser bei Microsoft statt. Der Launcher selbst hat kein Passwortfeld.</p></details>
+<details id="farben"><summary>Wie stelle ich die Farbkorrektur ein?</summary><p>Drücke in einer Welt die rechte Umschalttaste und suche unter „Module“ nach „Color Correction“. Schalte das Modul ein und wähle einen der sechs Bildstile. Mit „Vergleichen“ siehst du links das Original und rechts deine Änderungen. „Vollbild“ beendet den Vergleich.</p><p>Helligkeit, Gamma, Farbtemperatur und die übrigen Regler gelten für dein aktuelles Profil. HUD und Chat behalten ihre Farben. Beim ersten Start ist das Modul aus.</p><p><a href="media/color.webp">Menü und Schwarzweiß-Vergleich ansehen</a></p></details>
 <details><summary>Wie starte und beende ich ein Emote?</summary><p>Öffne in einer Welt mit <kbd>B</kbd> das Emote-Rad und klicke auf eine Figur. Mit <kbd>F5</kbd> siehst du dich selbst. Das Emote wiederholt sich, bis du es mit <kbd>X</kbd>, einem Klick auf die Mitte oder durch erneute Auswahl beendest. Die Tasten kannst du in der Minecraft-Steuerung ändern.</p><p>Winken, Salut, Flieger und Jubel laufen beim Gehen weiter. Side Step, Roboter, Shuffle und Verbeugen enden beim Losgehen. Auch Springen, Schleichen und Angreifen beenden das Emote.</p></details>
 <details><summary>Was ist neu in der Garderobe?</summary><p>In 0.17.1 haben alle zwölf Flügelpaare neue Formen und alle 31 Elytren neue Motive. Öffne im Pollo-Menü die Garderobe und wähle „Capes → Elytra“. Bewege den Mauszeiger über ein Design, um es vor der Auswahl zu vergrößern. Die 3D-Flügel findest du unter „3D-Cosmetics → Rücken“.</p><p><a href="media/wings.webp">Alle 12 Flügelpaare ansehen</a> · <a href="media/elytra.webp">Alle 31 Elytren ansehen</a></p></details>
 <details><summary>Wo installiere ich Mods?</summary><p>Unter „Mods“ im Launcher findest du 13 optionale Fabric-Mods. Ein Klick auf einen Namen öffnet die Projektseite. Mit „Hinzufügen“ prüfst du die Version und bestätigst den Download. Bereits separat installierte Mods sind als „Extern“ markiert. Beachte die Regeln deines Servers.</p></details>
